@@ -1,0 +1,37 @@
+
+[helsing]
+	#Range: 1 ~ 72000
+	protectionTicks = 300
+	#Range: 1 ~ 72000
+	curseWeaknessTicks = 120
+	#Range: 1 ~ 72000
+	cooldownFreezeTicks = 80
+	#Range: 1 ~ 72000
+	abilityCooldownTicks = 900
+	#Range: 0.0 ~ 10000.0
+	manaCost = 30.0
+	#Range: 0.0 ~ 1.0
+	attackReduction = 0.25
+	#Range: 1.0 ~ 32.0
+	allyRange = 5.0
+	#Range: 1.0 ~ 128.0
+	studyRange = 24.0
+	#Range: 1 ~ 72000
+	studyTicks = 60
+	#Range: 0 ~ 1200
+	studyMemoryTicks = 40
+	#Range: 5 ~ 200
+	crossbowLoadTicks = 30
+	#Range: 0.0 ~ 100.0
+	boltDamage = 3.0
+	#Range: 1 ~ 72000
+	ironSlowTicks = 80
+	#Range: 1 ~ 72000
+	runeDurationTicks = 160
+	#Range: 1.0 ~ 10.0
+	runeCostMultiplier = 1.5
+	#Range: 1 ~ 72000
+	enchantedWeaknessTicks = 120
+	#Range: 1 ~ 100
+	draculaReducedBloodHits = 3
+
