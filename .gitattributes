@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.jar binary
+*.mca binary
+*.mcc binary
+*.dat binary
+/saves/new_world2/level.dat filter=maniac-map
+/saves/new_world2/data/scoreboard.dat filter=maniac-map
