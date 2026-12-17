@@ -8,6 +8,10 @@ function maniac:classes/items_s/alchemist
 function maniac:classes/items_s/necromancer
 function maniac:classes/items_s/doctor
 function maniac:classes/items_s/dodeper
+function maniac:classes/items_s/helsing
+function maniac:classes/items_s/techies
+function maniac:classes/items_s/forester
+function maniac:classes/items_s/engineer
 
 
 function maniac:classes/items_m/death
